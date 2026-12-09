@@ -1,4 +1,6 @@
-CONTAINS PARAMETERS IN ENGLISH AND SPANISH
+English
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+This file CONTAINS PARAMETERS IN ENGLISH AND SPANISH
 
 This optimizer is a collection of tools, scripts, registry edits and configurations focused on improving Windows performance, reducing latency, optimizing internet connection and tweaking different system aspects for gaming and general use.
 
@@ -30,9 +32,36 @@ Apply only the tweaks you actually need
 This optimizer is provided for informational and system customization purposes only.
 
 Use at your own risk.
-direct or indirect damages
-any consequence resulting from the use of this content
 
-Each user is fully responsible for what they run on their own computer.
+Español
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Este archivo CONTIENE PARAMETROS EN INGLÉS Y ESPAÑOL
 
-Use this optimizer at your own risk.
+Este optimizador es un conjunto de herramientas, scripts, modificaciones del registro y configuraciones centradas en mejorar el rendimiento de Windows, reducir la latencia, optimizar la conexión a Internet y ajustar diferentes aspectos del sistema para juegos y uso general.
+
+El paquete incluye optimizaciones relacionadas con:
+
+Rendimiento del sistema
+Ajustes de red y DNS
+Ajustes de latencia
+Configuración de la memoria RAM
+Optimización del almacenamiento
+Desactivación de servicios innecesarios
+Limpieza de archivos temporales y caché
+Configuración de energía
+Ajustes para tarjetas gráficas NVIDIA
+Ajustes de periféricos
+Optimización del inicio de Windows y de los procesos
+Configuraciones de BCD y del Registro de Windows
+
+Dentro del optimizador encontrarás archivos .bat, .cmd, .reg, accesos directos y herramientas legítimas de terceros utilizadas habitualmente para la optimización y el diagnóstico del sistema.
+
+Antes de utilizar cualquier archivo, se recomienda comprender qué hace cada ajuste o configuración, especialmente si no estás familiarizado con ellos.
+
+Recomendaciones:
+
+Crear un punto de restauración antes de realizar cambios.
+Hacer una copia de seguridad de los archivos importantes.
+Aplicar únicamente los ajustes que realmente necesites.
+Este optimizador se proporciona exclusivamente con fines informativos y de personalización del sistema.
+Utilízalo bajo tu propia responsabilidad.
