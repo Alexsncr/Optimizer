@@ -5,7 +5,7 @@ This optimizer is a collection of tools, scripts, registry edits and configurati
 The pack includes optimizations related to:
 
 System performance
-Network and internet tweaks
+Network and DNS tweaks
 Latency tweaks
 RAM configuration
 Storage optimization
@@ -29,15 +29,7 @@ Apply only the tweaks you actually need
 
 This optimizer is provided for informational and system customization purposes only.
 
-I am not responsible for:
-
-system damage
-data loss
-Windows errors
-incompatibilities
-bans
-misuse
-incorrect configurations
+Use at your own risk.
 direct or indirect damages
 any consequence resulting from the use of this content
 
