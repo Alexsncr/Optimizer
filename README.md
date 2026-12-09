@@ -27,9 +27,8 @@ Recommended:
 
 Create a restore point before making changes
 Backup important files
-Apply only the tweaks you actually need
 
-This optimizer is provided for informational and system customization purposes only.
+This optimizer is provided exclusively to improve system performance and enable system customization.
 
 Use at your own risk.
 
@@ -58,10 +57,11 @@ Dentro del optimizador encontrarás archivos .bat, .cmd, .reg, accesos directos 
 
 Antes de utilizar cualquier archivo, se recomienda comprender qué hace cada ajuste o configuración, especialmente si no estás familiarizado con ellos.
 
-Recomendaciones:
+Recomendación:
 
 Crear un punto de restauración antes de realizar cambios.
 Hacer una copia de seguridad de los archivos importantes.
-Aplicar únicamente los ajustes que realmente necesites.
-Este optimizador se proporciona exclusivamente con fines informativos y de personalización del sistema.
+
+Este optimizador se proporciona exclusivamente con fines de ayudar al rendimiento y de personalización del sistema.
+
 Utilízalo bajo tu propia responsabilidad.
